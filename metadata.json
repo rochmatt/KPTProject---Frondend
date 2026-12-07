@@ -1,0 +1,6 @@
+{
+  "name": "KPT Project — Produk Digital & Lisensi Resmi",
+  "description": "Platform penyedia perangkat lunak kreator, akun AI siap pakai, dan paket saldo API dengan lisensi resmi dan pembayaran instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
